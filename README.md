@@ -1,10 +1,8 @@
 # 👋 Hello there! I'm Maria Fernanda
 
-Reservoir Engineer at **[Canacol Energy](https://canacolenergy.com)** 🇨🇴 — I combine reservoir engineering, petrophysics and software development to turn well and production data into faster, better-supported decisions for gas fields 📈
+Reservoir Engineer in the gas industry 🇨🇴 — I combine reservoir engineering, petrophysics and software development to turn well and production data into faster, better-supported decisions for gas fields 📈
 
-![Profile View Counter](https://komarev.com/ghpvc/?username=mgonzalez-canacol)
-
-- 🏢 I'm currently a **Reservoir Engineer at Canacol Energy**
+- 🏢 I'm currently a **Reservoir Engineer** at a gas exploration and production company
 - 🌱 I build automated, reproducible workflows that replace manual spreadsheet work in day-to-day reservoir engineering
 - 💬 I like to talk about **gas reservoir surveillance**, **well intervention opportunities** and **automating engineering workflows**
 - 🎁 I write short internal tutorials so colleagues can run these workflows themselves
@@ -34,4 +32,4 @@ Reservoir Engineer at **[Canacol Energy](https://canacolenergy.com)** 🇨🇴 �
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-> Code and data from Canacol projects are kept in private repositories.
+> Code and data from these projects are kept in private repositories.
